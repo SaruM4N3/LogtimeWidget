@@ -34,6 +34,10 @@ Enable the extension
 gnome-extensions enable soft-brightness@fifi.org
 ```
 
+> **Why `soft-brightness@fifi.org`?** The GNOME setup on the 42 Lyon cluster only loads extensions
+> from a list of approved UUIDs, so the widget installs under one of them to load on campus machines.
+> It is not related to the Soft Brightness extension.
+
 Restart GNOME Shell
 ```
 X11:    Alt+F2 → type 'r' → Enter
