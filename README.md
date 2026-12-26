@@ -39,10 +39,8 @@ gnome-extensions enable soft-brightness@fifi.org
 > It is not related to the Soft Brightness extension.
 
 Restart GNOME Shell
-```
-X11:    Alt+F2 → type 'r' → Enter
-Wayland: log out and log back in
-```
+- **X11:** press `Alt+F2`, type `r`, then `Enter`
+- **Wayland:** log out and log back in
 
 ## First Time Setup
 
